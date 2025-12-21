@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leaf Node Analyzer</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌿 Leaf Node Analyzer</h1>
+    <p class="subtitle">
+        Aplikasi untuk mengukur efisiensi algoritma Iteratif dan Rekursif
+        dalam menghitung jumlah leaf node pada pohon acak.
+    </p>
+
+    <!-- CARD 1 -->
+    <div class="card">
+        <h3>🌳 Generate Pohon Fantasi</h3>
+        <label for="inputN">Jumlah Node (n):</label><br><br>
+        <input id="inputN" type="number" value="10" min="1" />
+        <br><br>
+        <button type="button" id="btnGenerate">Generate Tree</button>
+        <p id="treeStatus">Status: belum generate.</p>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <h3>🧮 Hitung Leaf Nodes</h3>
+        <button type="button" id="btnRec">Hitung Rekursif</button>
+        <button type="button" id="btnIter">Hitung Iteratif</button>
+        <p id="result"></p>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+        <h3>📊 Pengujian Otomatis</h3>
+        <p>
+            Pengujian dilakukan untuk ukuran pohon:
+            <b>1, 10, 20, 50, 100, 500, 1000</b>
+        </p>
+        <button type="button" id="btnTest">Jalankan Pengujian</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Jumlah Node (n)</th>
+                    <th>Recursive (ms)</th>
+                    <th>Iterative (ms)</th>
+                </tr>
+            </thead>
+            <tbody id="resultTable"></tbody>
+        </table>
+    </div>
+
+    <!-- CHART -->
+    <canvas id="chart" height="120"></canvas>
+
+</div>
+
+<!-- SCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
