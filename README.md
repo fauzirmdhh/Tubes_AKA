@@ -1,9 +1,11 @@
-# 🌿 Leaf Node Analyzer
+# Tugas Besar Analisis Kompleksitas Algoritma 
 
 ## 📌 Deskripsi
-**Leaf Node Analyzer** adalah aplikasi berbasis web yang digunakan untuk menganalisis dan membandingkan efisiensi algoritma **rekursif** dan **iteratif** dalam menghitung jumlah *leaf node* pada sebuah pohon acak (random tree).
+Project ini bertujuan untuk melakukan **perbandingan algoritma iteratif dan rekursif dalam menghitung jumlah leaf node pada pohon acak**. Pohon dibuat secara acak dengan jumlah node tertentu, kemudian dilakukan perhitungan leaf node menggunakan dua pendekatan algoritma yang berbeda.
 
-Aplikasi ini dibuat sebagai media pembelajaran untuk memahami konsep **struktur data tree**, **rekursi**, **iterasi**, serta analisis performa algoritma berdasarkan waktu eksekusi.
+Perbandingan dilakukan berdasarkan **waktu eksekusi (performance)** dari masing-masing algoritma. Hasil pengujian ditampilkan dalam bentuk **tabel dan grafik**, sehingga memudahkan analisis efisiensi algoritma terhadap pertumbuhan ukuran pohon.
+
+Aplikasi ini diharapkan dapat membantu pemahaman konsep **struktur data tree**, **rekursi**, **iterasi**, serta penerapan analisis kompleksitas algoritma dalam kasus nyata.
 
 ---
 
@@ -11,10 +13,9 @@ Aplikasi ini dibuat sebagai media pembelajaran untuk memahami konsep **struktur 
 - 🌳 Generate pohon acak berdasarkan jumlah node
 - 🧮 Perhitungan jumlah leaf node menggunakan:
   - Algoritma Rekursif
-  - Algoritma Iteratif (Stack)
+  - Algoritma Iteratif
 - ⏱️ Pengujian performa otomatis pada berbagai ukuran pohon
 - 📊 Visualisasi perbandingan waktu eksekusi menggunakan grafik
-- 🎨 Tampilan antarmuka modern dan interaktif
 
 ---
 
@@ -31,4 +32,20 @@ Aplikasi ini dibuat sebagai media pembelajaran untuk memahami konsep **struktur 
 
 ### 1. Clone repository dari GitHub
 ```bash
-git clone https://github.com/username/leaf-node-analyzer.git
+git clone https://github.com/fauzirmdhh/Tubes_AKA.git
+```
+
+### 2. Masuk ke directory
+```bash
+cd Tubes_AKA
+```
+
+### 3. Open with Live Server 
+```
+Klik kanan pada file index,html dan pilih "Open with Live Server"
+```
+
+## Authors
+- [@fauzirmdhh](https://www.github.com/fauzirmdhh) - Muhammad Fauzi Ramadhan - 103012400044
+- [@Disroverity](https://www.github.com/Disroverity) - Muhammad Naufal Fadhillah –  103012400301
+
